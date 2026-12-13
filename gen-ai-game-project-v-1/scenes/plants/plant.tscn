@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://bqx8v4n2m3k5p"]
+
+[ext_resource type="Script" uid="uid://dyg3mfa3tib7c" path="res://scripts/cultivation/plant.gd" id="1_plant_script"]
+
+[node name="Plant" type="Node2D" unique_id=1521356196]
+script = ExtResource("1_plant_script")

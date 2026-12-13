@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://dwp1234568aa0"]
+
+[ext_resource type="Script" uid="uid://b4ocj1h5bbt3w" path="res://scripts/cultivation/world_plant.gd" id="1_wp_script"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 24.0
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_1"]
+size = Vector2(16, 16)
+
+[node name="WorldPlant" type="Area2D" unique_id=1105184550 groups=["world_plant"]]
+script = ExtResource("1_wp_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1313116493]
+shape = SubResource("CircleShape2D_1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1188790747]
+scale = Vector2(0.44000047, 0.44000047)
+texture = SubResource("PlaceholderTexture2D_1")

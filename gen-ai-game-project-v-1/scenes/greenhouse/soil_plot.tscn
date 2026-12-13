@@ -1,0 +1,77 @@
+[gd_scene format=3 uid="uid://c7y6h8t4nan2r"]
+
+[ext_resource type="Script" uid="uid://snpwpmwwowun" path="res://scripts/cultivation/soil_plot.gd" id="1_soil_script"]
+[ext_resource type="Texture2D" uid="uid://cijn1nfd674fr" path="res://assets/misc/plot.png" id="2_plot_tex"]
+[ext_resource type="Texture2D" uid="uid://dgnjmwpxe2ryo" path="res://assets/growing_plants/seed.png" id="3_seed_tex"]
+[ext_resource type="Texture2D" uid="uid://d0uttp0ps6vi0" path="res://assets/growing_plants/sprout_1.png" id="4_sprout_tex"]
+[ext_resource type="Texture2D" uid="uid://bwc1n4bwdov3j" path="res://assets/growing_plants/sprout_2.png" id="5_young_tex"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(49, 36)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_solid"]
+size = Vector2(37, 8.208328)
+
+[node name="SoilPlot" type="Area2D" unique_id=210825431 groups=["soil_plot"]]
+script = ExtResource("1_soil_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=958804762]
+position = Vector2(0.5, -13)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="SoilSprite" type="Sprite2D" parent="." unique_id=570139091]
+position = Vector2(0, -15)
+scale = Vector2(0.072, 0.072)
+texture = ExtResource("2_plot_tex")
+
+[node name="InteractionPrompt" type="Label" parent="." unique_id=988688600]
+z_index = -10
+offset_left = -19.0
+offset_top = -41.0
+offset_right = 85.0
+offset_bottom = -18.0
+scale = Vector2(0.36594087, 0.36594087)
+text = "E - Plant Seed"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlantVisualRoot" type="Node2D" parent="." unique_id=1044172597]
+position = Vector2(0, -20)
+
+[node name="SeedAnchor" type="Marker2D" parent="PlantVisualRoot" unique_id=1814186578]
+position = Vector2(0, 0)
+
+[node name="SeedSprite" type="Sprite2D" parent="PlantVisualRoot/SeedAnchor" unique_id=289703892]
+scale = Vector2(0.045, 0.045)
+texture = ExtResource("3_seed_tex")
+offset = Vector2(7, -1.5)
+
+[node name="SproutAnchor" type="Marker2D" parent="PlantVisualRoot" unique_id=1710759544]
+position = Vector2(0, -2)
+
+[node name="SproutSprite" type="Sprite2D" parent="PlantVisualRoot/SproutAnchor" unique_id=2031553794]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("4_sprout_tex")
+offset = Vector2(5.5, -21)
+
+[node name="YoungPlantAnchor" type="Marker2D" parent="PlantVisualRoot" unique_id=662252431]
+position = Vector2(0, -5)
+
+[node name="YoungPlantSprite" type="Sprite2D" parent="PlantVisualRoot/YoungPlantAnchor" unique_id=1775223920]
+scale = Vector2(0.055, 0.055)
+texture = ExtResource("5_young_tex")
+offset = Vector2(-6.5, -3.5)
+
+[node name="MaturePlantAnchor" type="Marker2D" parent="PlantVisualRoot" unique_id=1332630864]
+position = Vector2(0, -7)
+
+[node name="MaturePlantSprite" type="Sprite2D" parent="PlantVisualRoot/MaturePlantAnchor" unique_id=956201156]
+scale = Vector2(0.04, 0.04)
+
+[node name="SolidBody" type="StaticBody2D" parent="." unique_id=802316533]
+position = Vector2(0, -15)
+scale = Vector2(1, 0.9599997)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidBody" unique_id=1520565697]
+position = Vector2(0.5, 11.395832)
+shape = SubResource("RectangleShape2D_solid")

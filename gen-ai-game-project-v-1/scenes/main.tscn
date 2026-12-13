@@ -1,0 +1,433 @@
+[gd_scene format=3 uid="uid://dvg8k7y4m2p3q"]
+
+[ext_resource type="PackedScene" uid="uid://c2xvqfn8y3k4r" path="res://scenes/zane.tscn" id="1_zane"]
+[ext_resource type="PackedScene" uid="uid://c7y6h8t4nan2r" path="res://scenes/greenhouse/soil_plot.tscn" id="2_soil_plot"]
+[ext_resource type="Script" uid="uid://biqhdugus2ppu" path="res://scripts/cultivation/cultivation_manager.gd" id="3_cultivation_manager"]
+[ext_resource type="Script" uid="uid://bbr0rmydhb50g" path="res://scripts/cultivation/watering_can.gd" id="4_watering_can"]
+[ext_resource type="PackedScene" uid="uid://dwqk7h3m5n8p2" path="res://scenes/greenhouse/water_well.tscn" id="5_water_well"]
+[ext_resource type="Script" uid="uid://dkrqyowa3gnrb" path="res://ui/water_ui.gd" id="6_water_ui"]
+[ext_resource type="Script" uid="uid://byaahrkpwihnm" path="res://ui/interaction_prompt_ui.gd" id="7_interaction_prompt_ui"]
+[ext_resource type="Script" uid="uid://dwyttjvwvfc41" path="res://scripts/inventory/seed_inventory.gd" id="8_seed_inventory"]
+[ext_resource type="Script" uid="uid://d1l34aykys241" path="res://ui/small_bag_ui.gd" id="9_small_bag_ui"]
+[ext_resource type="Script" uid="uid://borrmgb1is822" path="res://scripts/economy/gold_manager.gd" id="10_gold_manager"]
+[ext_resource type="Script" uid="uid://bkvor6x3wsuxo" path="res://scripts/economy/delivery_manager.gd" id="11_delivery_manager"]
+[ext_resource type="Script" uid="uid://b8xhd038r36go" path="res://ui/gold_ui.gd" id="12_gold_ui"]
+[ext_resource type="Script" uid="uid://c26g20u0ycqg8" path="res://ui/delivery_ui.gd" id="13_delivery_ui"]
+[ext_resource type="Script" uid="uid://bgxy02mkqdre8" path="res://ui/telephone_shop_ui.gd" id="14_shop_ui"]
+[ext_resource type="PackedScene" uid="uid://c4h5j6k7l8nan" path="res://scenes/greenhouse/telephone.tscn" id="15_telephone"]
+[ext_resource type="Script" uid="uid://cnuukqj5cmsd4" path="res://scripts/interaction/delivery_spawner.gd" id="16_delivery_spawner"]
+[ext_resource type="Script" uid="uid://vcy1fyhxdi1y" path="res://scripts/cultivation/plant_carry_manager.gd" id="17_carry_manager"]
+[ext_resource type="PackedScene" uid="uid://drpd1234568aa" path="res://scenes/greenhouse/rare_plant_display.tscn" id="18_rare_display"]
+[ext_resource type="PackedScene" uid="uid://ce8knvsubxuc7" path="res://scenes/greenhouse/packing_station.tscn" id="19_packing_station"]
+[ext_resource type="PackedScene" uid="uid://oxiqxcmhchy3" path="res://scenes/ui/pause_menu.tscn" id="20_pause_menu"]
+[ext_resource type="Texture2D" uid="uid://cff0sl2og1410" path="res://assets/ui_ingame/gold_ui.png" id="21_gold_ui_tex"]
+[ext_resource type="Texture2D" uid="uid://bbhtgwx8bvh1w" path="res://assets/ui_ingame/seed_ui.png" id="22_seed_ui_tex"]
+[ext_resource type="Texture2D" uid="uid://bbl654sqp8n1w" path="res://assets/ui_ingame/water_ui.png" id="26_water_ui_tex"]
+[ext_resource type="Texture2D" uid="uid://dr5dhsa7hoxkx" path="res://assets/environment play area/environment play area.png" id="23_env_bg_tex"]
+[ext_resource type="Texture2D" uid="uid://bsfsq3kbi26rl" path="res://assets/environment play area/background_belakang.jpg" id="24_bg_belakang_tex"]
+[ext_resource type="Texture2D" uid="uid://cjw5v8ojyn7pb" path="res://assets/environment play area/grass_front.png" id="25_grass_front_tex"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wall_left"]
+size = Vector2(173.8282, 460.1989)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wall_right"]
+size = Vector2(118.28287, 700)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wall_top"]
+size = Vector2(840, 248)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_wall_bottom"]
+size = Vector2(1102, 44)
+
+[node name="Main" type="Node2D" unique_id=1907677058]
+y_sort_enabled = true
+
+[node name="BackgroundBelakang" type="Sprite2D" parent="." unique_id=297873310]
+z_index = -200
+z_as_relative = false
+position = Vector2(576, 324)
+scale = Vector2(0.44000062, 0.44000062)
+texture = ExtResource("24_bg_belakang_tex")
+
+[node name="EnvironmentBackground" type="Sprite2D" parent="." unique_id=297873311]
+z_index = -100
+z_as_relative = false
+position = Vector2(578.00006, 329.00003)
+scale = Vector2(0.575, 0.575)
+texture = ExtResource("23_env_bg_tex")
+
+[node name="Zane" parent="." unique_id=903943538 instance=ExtResource("1_zane")]
+position = Vector2(581, 515)
+scale = Vector2(2.9, 2.9)
+
+[node name="CultivationManager" type="Node" parent="." unique_id=1217808623]
+script = ExtResource("3_cultivation_manager")
+
+[node name="WateringCan" type="Node" parent="." unique_id=166702581]
+script = ExtResource("4_watering_can")
+
+[node name="SeedInventory" type="Node" parent="." unique_id=166702582]
+script = ExtResource("8_seed_inventory")
+
+[node name="GoldManager" type="Node" parent="." unique_id=166702583]
+script = ExtResource("10_gold_manager")
+
+[node name="DeliveryManager" type="Node" parent="." unique_id=166702584]
+script = ExtResource("11_delivery_manager")
+
+[node name="DeliverySpawner" type="Node" parent="." unique_id=166702585]
+script = ExtResource("16_delivery_spawner")
+
+[node name="PlantCarryManager" type="Node" parent="." unique_id=166702586]
+script = ExtResource("17_carry_manager")
+
+[node name="SoilPlot01" parent="." unique_id=1670743967 instance=ExtResource("2_soil_plot")]
+position = Vector2(268, 422)
+scale = Vector2(2.2251227, 2.24)
+
+[node name="SoilPlot02" parent="." unique_id=904035569 instance=ExtResource("2_soil_plot")]
+position = Vector2(437, 426.00003)
+scale = Vector2(2.24, 2.24)
+
+[node name="SoilPlot03" parent="." unique_id=291354760 instance=ExtResource("2_soil_plot")]
+position = Vector2(231.99997, 509)
+scale = Vector2(2.24, 2.24)
+
+[node name="SoilPlot04" parent="." unique_id=954847190 instance=ExtResource("2_soil_plot")]
+position = Vector2(411, 510)
+scale = Vector2(2.24, 2.24)
+
+[node name="SoilPlot05" parent="." unique_id=1541418523 instance=ExtResource("2_soil_plot")]
+position = Vector2(198, 599)
+scale = Vector2(2.24, 2.24)
+
+[node name="SoilPlot06" parent="." unique_id=602521828 instance=ExtResource("2_soil_plot")]
+position = Vector2(383, 598)
+scale = Vector2(2.24, 2.24)
+
+[node name="WaterWell" parent="." unique_id=1996179732 instance=ExtResource("5_water_well")]
+position = Vector2(882, 250)
+scale = Vector2(4.439999, 4.439999)
+
+[node name="Telephone" parent="." unique_id=1996179733 instance=ExtResource("15_telephone")]
+position = Vector2(982, 537)
+scale = Vector2(3.246089, 3.246089)
+
+[node name="PackingStation" parent="." unique_id=1996179735 instance=ExtResource("19_packing_station")]
+position = Vector2(854, 552)
+scale = Vector2(1.9692631, 1.9763527)
+
+[node name="RarePlantDisplay" parent="." unique_id=1996179734 instance=ExtResource("18_rare_display")]
+position = Vector2(581, 243)
+scale = Vector2(1.5930387, 1.5200024)
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1002981517]
+layer = 10
+
+[node name="GoldUI" type="Control" parent="CanvasLayer" unique_id=987654330]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 10.0
+offset_top = 8.0
+offset_right = 221.0
+offset_bottom = 68.0
+script = ExtResource("12_gold_ui")
+
+[node name="CoinIcon" type="TextureRect" parent="CanvasLayer/GoldUI" unique_id=987654331]
+layout_mode = 0
+offset_right = 211.0
+offset_bottom = 60.0
+texture = ExtResource("21_gold_ui_tex")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="GoldLabel" type="Label" parent="CanvasLayer/GoldUI/CoinIcon" unique_id=987654333]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 16.0
+offset_right = 200.0
+offset_bottom = 44.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "300 G"
+vertical_alignment = 1
+
+[node name="SmallBagUI" type="Control" parent="CanvasLayer" unique_id=987654322]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 10.0
+offset_top = 74.0
+offset_right = 200.0
+offset_bottom = 134.0
+script = ExtResource("9_small_bag_ui")
+
+[node name="BagIcon" type="TextureRect" parent="CanvasLayer/SmallBagUI" unique_id=987654323]
+layout_mode = 0
+offset_right = 190.0
+offset_bottom = 60.0
+texture = ExtResource("22_seed_ui_tex")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="SeedCountLabel" type="Label" parent="CanvasLayer/SmallBagUI/BagIcon" unique_id=987654325]
+layout_mode = 0
+offset_left = 104.0
+offset_top = 16.0
+offset_right = 180.0
+offset_bottom = 44.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 18
+text = "3"
+vertical_alignment = 1
+
+[node name="WaterUI" type="Control" parent="CanvasLayer" unique_id=429883684]
+layout_mode = 3
+anchors_preset = 0
+offset_left = 10.0
+offset_top = 140.0
+offset_right = 351.0
+offset_bottom = 200.0
+script = ExtResource("6_water_ui")
+
+[node name="WaterIcon" type="TextureRect" parent="CanvasLayer/WaterUI" unique_id=1244316618]
+layout_mode = 0
+offset_right = 341.0
+offset_bottom = 60.0
+texture = ExtResource("26_water_ui_tex")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="BoxesLabel" type="Label" parent="CanvasLayer/WaterUI" unique_id=1652240489]
+layout_mode = 0
+offset_left = 138.0
+offset_top = 18.0
+offset_right = 262.0
+offset_bottom = 46.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "■■■■■■■■■■"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="AmountLabel" type="Label" parent="CanvasLayer/WaterUI" unique_id=1942480023]
+layout_mode = 0
+offset_left = 268.0
+offset_top = 18.0
+offset_right = 335.0
+offset_bottom = 46.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_font_sizes/font_size = 16
+text = "10/10"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="InteractionPromptUI" type="Control" parent="CanvasLayer" unique_id=987654321]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -2.0
+offset_bottom = -2.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("7_interaction_prompt_ui")
+
+[node name="PromptLabel" type="Label" parent="CanvasLayer/InteractionPromptUI" unique_id=123456789]
+layout_mode = 0
+offset_right = 200.0
+offset_bottom = 23.0
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="DeliveryUI" type="Control" parent="CanvasLayer" unique_id=987654340]
+layout_mode = 3
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 300.0
+offset_top = -80.0
+offset_right = -300.0
+offset_bottom = -20.0
+grow_horizontal = 2
+grow_vertical = 0
+script = ExtResource("13_delivery_ui")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/DeliveryUI" unique_id=987654341]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="StatusLabel" type="Label" parent="CanvasLayer/DeliveryUI/VBoxContainer" unique_id=987654342]
+layout_mode = 2
+text = "Wait for your order to arrive"
+horizontal_alignment = 1
+
+[node name="ProgressBar" type="ProgressBar" parent="CanvasLayer/DeliveryUI/VBoxContainer" unique_id=987654343]
+layout_mode = 2
+
+[node name="TelephoneShopUI" type="Control" parent="CanvasLayer" unique_id=987654350]
+visible = false
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("14_shop_ui")
+
+[node name="Panel" type="Panel" parent="CanvasLayer/TelephoneShopUI" unique_id=987654351]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -180.0
+offset_top = -210.0
+offset_right = 180.0
+offset_bottom = 210.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/TelephoneShopUI/Panel" unique_id=987654352]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 16.0
+offset_top = 16.0
+offset_right = -16.0
+offset_bottom = -16.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TitleLabel" type="Label" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer" unique_id=987654353]
+layout_mode = 2
+text = "Telephone Shop"
+horizontal_alignment = 1
+
+[node name="ItemLabel" type="Label" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer" unique_id=987654354]
+layout_mode = 2
+text = "Seeds"
+horizontal_alignment = 1
+
+[node name="PriceLabel" type="Label" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer" unique_id=987654355]
+layout_mode = 2
+text = "Price: 50 G / unit"
+horizontal_alignment = 1
+
+[node name="QtyRow" type="HBoxContainer" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer" unique_id=987654356]
+layout_mode = 2
+alignment = 1
+
+[node name="MinusButton" type="Button" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer/QtyRow" unique_id=987654357]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+text = "-"
+
+[node name="QuantityLabel" type="Label" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer/QtyRow" unique_id=987654358]
+custom_minimum_size = Vector2(60, 40)
+layout_mode = 2
+text = "1"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PlusButton" type="Button" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer/QtyRow" unique_id=987654359]
+custom_minimum_size = Vector2(40, 40)
+layout_mode = 2
+text = "+"
+
+[node name="TotalLabel" type="Label" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer" unique_id=987654360]
+layout_mode = 2
+text = "Total: 50 G"
+horizontal_alignment = 1
+
+[node name="GoldLabel" type="Label" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer" unique_id=987654361]
+layout_mode = 2
+text = "Gold: 300 G"
+horizontal_alignment = 1
+
+[node name="MessageLabel" type="Label" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer" unique_id=987654362]
+layout_mode = 2
+horizontal_alignment = 1
+
+[node name="PackageStatusLabel" type="Label" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer" unique_id=987654366]
+layout_mode = 2
+text = "PACKAGE: 0 / 3"
+horizontal_alignment = 1
+
+[node name="SendPackageButton" type="Button" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer" unique_id=987654367]
+custom_minimum_size = Vector2(0, 36)
+layout_mode = 2
+text = "Send Package"
+
+[node name="ButtonsRow" type="HBoxContainer" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer" unique_id=987654363]
+layout_mode = 2
+alignment = 1
+
+[node name="ConfirmButton" type="Button" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer/ButtonsRow" unique_id=987654364]
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+text = "Confirm Order"
+
+[node name="CloseButton" type="Button" parent="CanvasLayer/TelephoneShopUI/Panel/VBoxContainer/ButtonsRow" unique_id=987654365]
+custom_minimum_size = Vector2(120, 40)
+layout_mode = 2
+text = "Close"
+
+[node name="PauseMenu" parent="CanvasLayer" unique_id=1898682609 instance=ExtResource("20_pause_menu")]
+
+[node name="WorldBounds" type="Node2D" parent="." unique_id=805996157]
+visible = false
+
+[node name="WallLeft" type="StaticBody2D" parent="WorldBounds" unique_id=576288549]
+position = Vector2(330, 330)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBounds/WallLeft" unique_id=505563881]
+position = Vector2(-223.81593, 48.322357)
+rotation = -2.690607
+shape = SubResource("RectangleShape2D_wall_left")
+
+[node name="WallRight" type="StaticBody2D" parent="WorldBounds" unique_id=167779552]
+position = Vector2(1150, 330)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBounds/WallRight" unique_id=131545527]
+position = Vector2(-115.3689, 65.43454)
+rotation = -0.43178833
+shape = SubResource("RectangleShape2D_wall_right")
+
+[node name="WallTop" type="StaticBody2D" parent="WorldBounds" unique_id=1173915658]
+position = Vector2(740, 10)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBounds/WallTop" unique_id=838295917]
+position = Vector2(-157, 165)
+shape = SubResource("RectangleShape2D_wall_top")
+
+[node name="WallBottom" type="StaticBody2D" parent="WorldBounds" unique_id=1942682963]
+position = Vector2(740, 650)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="WorldBounds/WallBottom" unique_id=1187277119]
+position = Vector2(-131, -12)
+shape = SubResource("RectangleShape2D_wall_bottom")
+
+[node name="GrassFront" type="Sprite2D" parent="." unique_id=297873312]
+z_index = 200
+z_as_relative = false
+position = Vector2(424, 614)
+scale = Vector2(0.44436303, 0.34261847)
+texture = ExtResource("25_grass_front_tex")
+
+[node name="GrassFront" type="Sprite2D" parent="GrassFront" unique_id=523708389]
+z_index = 200
+z_as_relative = false
+position = Vector2(2077.1306, 17.512154)
+scale = Vector2(1.2014511, 0.9263582)
+texture = ExtResource("25_grass_front_tex")
+
+[editable path="SoilPlot01"]
+[editable path="SoilPlot02"]
+[editable path="SoilPlot03"]

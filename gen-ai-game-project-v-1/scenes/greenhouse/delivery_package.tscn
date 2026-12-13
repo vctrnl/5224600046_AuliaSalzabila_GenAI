@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3 uid="uid://dpkg123456789"]
+
+[ext_resource type="Script" path="res://scripts/interaction/delivery_package.gd" id="1_pkg_script"]
+[ext_resource type="Texture2D" path="res://assets/misc/box_order.png" id="2_box_order_tex"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(32, 32)
+
+[node name="DeliveryPackage" type="Area2D" groups=["delivery_package"]]
+z_index = 5
+script = ExtResource("1_pkg_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+shape = SubResource("RectangleShape2D_1")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = ExtResource("2_box_order_tex")
+scale = Vector2(0.12, 0.12)

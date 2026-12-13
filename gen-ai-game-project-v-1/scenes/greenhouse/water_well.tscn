@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://dwqk7h3m5n8p2"]
+
+[ext_resource type="Script" uid="uid://bf1qowb55fxkk" path="res://scripts/interaction/water_well.gd" id="1_well_script"]
+[ext_resource type="Texture2D" uid="uid://b2pwqlq62li70" path="res://assets/misc/well.png" id="2_well_tex"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_1"]
+radius = 40.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_solid"]
+radius = 13.0
+
+[node name="WaterWell" type="Area2D" unique_id=1417059159 groups=["water_well"]]
+script = ExtResource("1_well_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2083627844]
+position = Vector2(2.3841858e-07, 18)
+scale = Vector2(0.6000006, 0.6000006)
+shape = SubResource("CircleShape2D_1")
+
+[node name="WellSprite" type="Sprite2D" parent="." unique_id=691090264]
+scale = Vector2(0.05, 0.05)
+texture = ExtResource("2_well_tex")
+
+[node name="InteractionPrompt" type="Label" parent="." unique_id=401686800]
+z_index = -10
+offset_left = -19.000008
+offset_top = -30.999998
+offset_right = 100.99999
+offset_bottom = -7.999998
+scale = Vector2(0.3200006, 0.3200006)
+text = "E - Refill Water"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SolidBody" type="StaticBody2D" parent="." unique_id=1390396244]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidBody" unique_id=1218748610]
+position = Vector2(0, 11)
+scale = Vector2(0.8399994, 0.8399994)
+shape = SubResource("CircleShape2D_solid")

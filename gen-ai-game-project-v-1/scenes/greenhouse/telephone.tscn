@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://c4h5j6k7l8nan"]
+
+[ext_resource type="Script" uid="uid://13l3pdyie1f4" path="res://scripts/interaction/telephone.gd" id="1_tel_script"]
+[ext_resource type="Texture2D" uid="uid://d0sqmx23hsds3" path="res://assets/misc/telephone.png" id="2_tel_tex"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(48, 48)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_solid"]
+size = Vector2(33.070763, 16.62582)
+
+[node name="Telephone" type="Area2D" unique_id=849298947 groups=["telephone"]]
+script = ExtResource("1_tel_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=608972981]
+position = Vector2(0, -6)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=659385946]
+scale = Vector2(0.055, 0.055)
+texture = ExtResource("2_tel_tex")
+
+[node name="SolidBody" type="StaticBody2D" parent="." unique_id=684026777]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidBody" unique_id=1119181610]
+position = Vector2(2.959959, 5.675533)
+rotation = -0.26161003
+shape = SubResource("RectangleShape2D_solid")

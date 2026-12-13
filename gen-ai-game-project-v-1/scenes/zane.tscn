@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://c2xvqfn8y3k4r"]
+
+[ext_resource type="Script" uid="uid://4f7wiu4rhtlc" path="res://scripts/zane.gd" id="1_zane_script"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(20, 6.240425)
+
+[node name="Zane" type="CharacterBody2D" unique_id=2053181314 groups=["player"]]
+scale = Vector2(0.62311506, 0.63400286)
+script = ExtResource("1_zane_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=131740595]
+position = Vector2(0, -3.062905)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2049869352]
+position = Vector2(0, -29)
+scale = Vector2(0.075, 0.075)
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=77313720]
+position = Vector2(0, -25)
+zoom = Vector2(1.6, 1.6)
+limit_left = 0
+limit_top = 0
+limit_right = 1152
+limit_bottom = 648
+position_smoothing_enabled = true

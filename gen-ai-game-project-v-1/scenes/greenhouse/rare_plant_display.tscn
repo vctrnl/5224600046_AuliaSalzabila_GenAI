@@ -1,0 +1,370 @@
+[gd_scene format=3 uid="uid://drpd1234568aa"]
+
+[ext_resource type="Script" uid="uid://cgs3qbhn4rqhj" path="res://scripts/collection/rare_plant_display.gd" id="1_rpd_script"]
+[ext_resource type="Texture2D" uid="uid://dnjq64x0yfvrk" path="res://assets/misc/rak2.png" id="2_rak_tex"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(232, 168)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_sil"]
+size = Vector2(22, 22)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_solid"]
+size = Vector2(224, 166.5)
+
+[node name="RarePlantDisplay" type="Area2D" unique_id=2012554453 groups=["rare_plant_display"]]
+script = ExtResource("1_rpd_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=693596342]
+position = Vector2(-1, -2)
+shape = SubResource("RectangleShape2D_1")
+
+[node name="RackBackground" type="Sprite2D" parent="." unique_id=614639416]
+position = Vector2(0, -2)
+scale = Vector2(0.128, 0.137)
+texture = ExtResource("2_rak_tex")
+
+[node name="RackFrame" type="Sprite2D" parent="." unique_id=1183846278]
+visible = false
+modulate = Color(0.35, 0.22, 0.12, 1)
+position = Vector2(0, -62)
+scale = Vector2(1, 0.08)
+
+[node name="RackFrameBottom" type="Sprite2D" parent="." unique_id=1553219637]
+modulate = Color(0.35, 0.22, 0.12, 1)
+position = Vector2(0, 47)
+scale = Vector2(1, 0.08)
+
+[node name="SlotsContainer" type="Node2D" parent="." unique_id=1260087370]
+scale = Vector2(0.9100851, 0.9100851)
+
+[node name="Slot_00" type="Node2D" parent="SlotsContainer" unique_id=2126252631]
+position = Vector2(-79, -82.409874)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_00" unique_id=988507931]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_00" unique_id=1653643826]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_00" unique_id=1822918272]
+visible = false
+offset_left = -26.0
+offset_top = 10.0
+offset_right = 26.0
+offset_bottom = 26.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_01" type="Node2D" parent="SlotsContainer" unique_id=2065011127]
+position = Vector2(-41, -82.409874)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_01" unique_id=656697228]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_01" unique_id=118407325]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_01" unique_id=259128390]
+visible = false
+offset_left = -26.0
+offset_top = 12.0
+offset_right = 26.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_02" type="Node2D" parent="SlotsContainer" unique_id=2048897298]
+position = Vector2(0, -81.409874)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_02" unique_id=1631026376]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_02" unique_id=54506647]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_02" unique_id=575562047]
+visible = false
+offset_left = -26.0
+offset_top = 10.0
+offset_right = 26.0
+offset_bottom = 26.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_03" type="Node2D" parent="SlotsContainer" unique_id=475167626]
+position = Vector2(42, -81.409874)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_03" unique_id=1220725135]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_03" unique_id=1783022398]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_03" unique_id=1288934640]
+visible = false
+offset_left = -26.0
+offset_top = 12.0
+offset_right = 26.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_04" type="Node2D" parent="SlotsContainer" unique_id=1405546340]
+position = Vector2(80, -82.409874)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_04" unique_id=392417549]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_04" unique_id=268992000]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_04" unique_id=410808869]
+visible = false
+offset_left = -26.0
+offset_top = 10.0
+offset_right = 26.0
+offset_bottom = 26.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_05" type="Node2D" parent="SlotsContainer" unique_id=610634214]
+position = Vector2(-79, -39.65554)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_05" unique_id=991579443]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_05" unique_id=235201421]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_05" unique_id=2014800120]
+visible = false
+offset_left = -26.0
+offset_top = 10.0
+offset_right = 26.0
+offset_bottom = 26.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_06" type="Node2D" parent="SlotsContainer" unique_id=1576704555]
+position = Vector2(-41, -40.65554)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_06" unique_id=660464542]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_06" unique_id=1431946217]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_06" unique_id=541243854]
+visible = false
+offset_left = -26.0
+offset_top = 12.0
+offset_right = 26.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_07" type="Node2D" parent="SlotsContainer" unique_id=1328866869]
+position = Vector2(0, -40.65554)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_07" unique_id=186777635]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_07" unique_id=1331881505]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_07" unique_id=1815346241]
+visible = false
+offset_left = -26.0
+offset_top = 10.0
+offset_right = 26.0
+offset_bottom = 26.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_08" type="Node2D" parent="SlotsContainer" unique_id=565955504]
+position = Vector2(42, -40.65554)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_08" unique_id=661484440]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_08" unique_id=160543948]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_08" unique_id=939390170]
+visible = false
+offset_left = -26.0
+offset_top = 12.0
+offset_right = 26.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_09" type="Node2D" parent="SlotsContainer" unique_id=276022121]
+position = Vector2(80, -40.65554)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_09" unique_id=43286576]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_09" unique_id=893178684]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_09" unique_id=405871442]
+visible = false
+offset_left = -26.0
+offset_top = 12.0
+offset_right = 26.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_10" type="Node2D" parent="SlotsContainer" unique_id=1285029910]
+position = Vector2(-79, 2)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_10" unique_id=1890661939]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_10" unique_id=495882893]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_10" unique_id=533654003]
+visible = false
+offset_left = -26.0
+offset_top = 12.0
+offset_right = 26.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_11" type="Node2D" parent="SlotsContainer" unique_id=132986662]
+position = Vector2(-41, 2)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_11" unique_id=1509697024]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_11" unique_id=925629530]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_11" unique_id=216371048]
+visible = false
+offset_left = -26.0
+offset_top = 11.0
+offset_right = 26.0
+offset_bottom = 27.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_12" type="Node2D" parent="SlotsContainer" unique_id=789165961]
+position = Vector2(0, 2)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_12" unique_id=677381887]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_12" unique_id=540323169]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_12" unique_id=1188963503]
+visible = false
+offset_left = -26.0
+offset_top = 12.0
+offset_right = 26.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_13" type="Node2D" parent="SlotsContainer" unique_id=1747132300]
+position = Vector2(42, 2)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_13" unique_id=1078198599]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_13" unique_id=47860467]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_13" unique_id=1215709608]
+visible = false
+offset_left = -26.0
+offset_top = 12.0
+offset_right = 26.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Slot_14" type="Node2D" parent="SlotsContainer" unique_id=750703314]
+position = Vector2(80, 2)
+
+[node name="Silhouette" type="Sprite2D" parent="SlotsContainer/Slot_14" unique_id=275030637]
+visible = false
+modulate = Color(0.15, 0.12, 0.1, 0.9)
+texture = SubResource("PlaceholderTexture2D_sil")
+
+[node name="PlantSprite" type="Sprite2D" parent="SlotsContainer/Slot_14" unique_id=1182358800]
+scale = Vector2(0.08, 0.08)
+
+[node name="NameLabel" type="Label" parent="SlotsContainer/Slot_14" unique_id=419849376]
+visible = false
+offset_left = -26.0
+offset_top = 12.0
+offset_right = 26.0
+offset_bottom = 28.0
+theme_override_font_sizes/font_size = 8
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CounterLabel" type="Label" parent="." unique_id=995212115]
+visible = false
+offset_left = -120.0
+offset_top = -111.0
+offset_right = 120.0
+offset_bottom = -88.0
+text = "RARE PLANTS: 0 / 15"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SolidBody" type="StaticBody2D" parent="." unique_id=63423219]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidBody" unique_id=1889015156]
+position = Vector2(0, -22.75)
+shape = SubResource("RectangleShape2D_solid")

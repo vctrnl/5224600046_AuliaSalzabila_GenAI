@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://ce8knvsubxuc7"]
+
+[ext_resource type="Script" uid="uid://ciyo8usj1x2ry" path="res://scripts/economy/packing_station.gd" id="1_pkst_script"]
+[ext_resource type="Texture2D" uid="uid://iq4fmmrq1c46" path="res://assets/misc/packing_station.png" id="2_pack_tex"]
+[ext_resource type="Texture2D" uid="uid://bhge6mmadsxi7" path="res://assets/misc/box_send.png" id="3_box_send_tex"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(120, 80)
+
+[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_1"]
+size = Vector2(96, 56)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_solid"]
+size = Vector2(82, 29)
+
+[node name="PackingStation" type="Area2D" unique_id=230203112 groups=["packing_station"]]
+script = ExtResource("1_pkst_script")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1342221889]
+shape = SubResource("RectangleShape2D_1")
+
+[node name="TableSprite" type="Sprite2D" parent="." unique_id=1133516671]
+scale = Vector2(0.09, 0.09)
+texture = ExtResource("2_pack_tex")
+
+[node name="BoxSprite" type="Sprite2D" parent="." unique_id=1989259054]
+position = Vector2(1.0000002, -18)
+scale = Vector2(0.06325136, 0.06325137)
+texture = ExtResource("3_box_send_tex")
+
+[node name="SlotContainer" type="Node2D" parent="." unique_id=1912437417]
+visible = false
+position = Vector2(0, -4)
+
+[node name="Slot0" type="Node2D" parent="SlotContainer" unique_id=1316482608]
+position = Vector2(1, -14)
+scale = Vector2(0.44000018, 0.44000018)
+
+[node name="Fill" type="Sprite2D" parent="SlotContainer/Slot0" unique_id=1840435567]
+visible = false
+modulate = Color(0.2, 1, 0.3, 1)
+scale = Vector2(0.18, 0.18)
+texture = SubResource("PlaceholderTexture2D_1")
+
+[node name="Slot1" type="Node2D" parent="SlotContainer" unique_id=23040157]
+position = Vector2(0, -14)
+scale = Vector2(0.3200004, 0.3200004)
+
+[node name="Fill" type="Sprite2D" parent="SlotContainer/Slot1" unique_id=1271929273]
+visible = false
+modulate = Color(0.2, 1, 0.3, 1)
+scale = Vector2(0.18, 0.18)
+texture = SubResource("PlaceholderTexture2D_1")
+
+[node name="Slot2" type="Node2D" parent="SlotContainer" unique_id=2108523808]
+position = Vector2(0, -14)
+scale = Vector2(0.44000006, 0.44000006)
+
+[node name="Fill" type="Sprite2D" parent="SlotContainer/Slot2" unique_id=967639457]
+visible = false
+modulate = Color(0.2, 1, 0.3, 1)
+scale = Vector2(0.18, 0.18)
+texture = SubResource("PlaceholderTexture2D_1")
+
+[node name="PackageLabel" type="Label" parent="." unique_id=197163792]
+offset_left = -32.0
+offset_top = -49.0
+offset_right = 121.0
+offset_bottom = -26.0
+scale = Vector2(0.39999935, 0.39999935)
+text = "SELL PACKAGE: 0 / 3"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="SolidBody" type="StaticBody2D" parent="." unique_id=1869041329]
+position = Vector2(0, 8)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SolidBody" unique_id=454370848]
+position = Vector2(0, 5.5)
+shape = SubResource("RectangleShape2D_solid")

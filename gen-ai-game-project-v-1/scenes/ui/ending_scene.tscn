@@ -1,0 +1,862 @@
+[gd_scene format=3 uid="uid://rxm2e3rgs5aa"]
+
+[ext_resource type="Script" uid="uid://bpeye5nxux6qh" path="res://ui/ending_scene.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://dobokfe0nx65c" path="res://assets/ending/ending_book.png" id="2_ending_book"]
+
+[node name="EndingScene" type="Control" unique_id=1186255319]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="ColorRect" parent="." unique_id=1861418203]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.043137256, 0.05490196, 0.039215688, 1)
+
+[node name="BookFrame" type="AspectRatioContainer" parent="." unique_id=1999000001]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+ratio = 1.777778
+
+[node name="BookPanel" type="TextureRect" parent="BookFrame" unique_id=1861418204]
+unique_name_in_owner = true
+layout_mode = 2
+texture = ExtResource("2_ending_book")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantPages" type="Control" parent="BookFrame/BookPanel" unique_id=1999000002]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Page1" type="Control" parent="BookFrame/BookPanel/PlantPages" unique_id=1999000101]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PlantSlot1" type="Control" parent="BookFrame/BookPanel/PlantPages/Page1" unique_id=1999000111]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 187.0
+offset_top = 74.99994
+offset_right = 367.0
+offset_bottom = 254.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page1/PlantSlot1" unique_id=1999000112]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page1/PlantSlot1" unique_id=1999000113]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot2" type="Control" parent="BookFrame/BookPanel/PlantPages/Page1" unique_id=1999000121]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 352.0
+offset_top = 74.99994
+offset_right = 532.0
+offset_bottom = 254.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page1/PlantSlot2" unique_id=1999000122]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page1/PlantSlot2" unique_id=1999000123]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot3" type="Control" parent="BookFrame/BookPanel/PlantPages/Page1" unique_id=1999000131]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 260.0
+offset_top = 291.99994
+offset_right = 440.0
+offset_bottom = 471.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page1/PlantSlot3" unique_id=1999000132]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page1/PlantSlot3" unique_id=1999000133]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot4" type="Control" parent="BookFrame/BookPanel/PlantPages/Page1" unique_id=1999000141]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 615.0
+offset_top = 74.99994
+offset_right = 795.0
+offset_bottom = 254.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page1/PlantSlot4" unique_id=1999000142]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page1/PlantSlot4" unique_id=1999000143]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot5" type="Control" parent="BookFrame/BookPanel/PlantPages/Page1" unique_id=1999000151]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 789.0
+offset_top = 74.99994
+offset_right = 969.0
+offset_bottom = 254.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page1/PlantSlot5" unique_id=1999000152]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page1/PlantSlot5" unique_id=1999000153]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Page2" type="Control" parent="BookFrame/BookPanel/PlantPages" unique_id=1999000201]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PlantSlot1" type="Control" parent="BookFrame/BookPanel/PlantPages/Page2" unique_id=1999000211]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 188.0
+offset_top = 74.99994
+offset_right = 368.0
+offset_bottom = 254.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page2/PlantSlot1" unique_id=1999000212]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page2/PlantSlot1" unique_id=1999000213]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot2" type="Control" parent="BookFrame/BookPanel/PlantPages/Page2" unique_id=1999000221]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 352.0
+offset_top = 73.99994
+offset_right = 532.0
+offset_bottom = 253.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page2/PlantSlot2" unique_id=1999000222]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page2/PlantSlot2" unique_id=1999000223]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot3" type="Control" parent="BookFrame/BookPanel/PlantPages/Page2" unique_id=1999000231]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 260.0
+offset_top = 291.99994
+offset_right = 440.0
+offset_bottom = 471.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page2/PlantSlot3" unique_id=1999000232]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page2/PlantSlot3" unique_id=1999000233]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot4" type="Control" parent="BookFrame/BookPanel/PlantPages/Page2" unique_id=1999000241]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 615.0
+offset_top = 74.99994
+offset_right = 795.0
+offset_bottom = 254.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page2/PlantSlot4" unique_id=1999000242]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page2/PlantSlot4" unique_id=1999000243]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot5" type="Control" parent="BookFrame/BookPanel/PlantPages/Page2" unique_id=1999000251]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 789.0
+offset_top = 75.99994
+offset_right = 969.0
+offset_bottom = 255.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page2/PlantSlot5" unique_id=1999000252]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page2/PlantSlot5" unique_id=1999000253]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="Page3" type="Control" parent="BookFrame/BookPanel/PlantPages" unique_id=1999000301]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PlantSlot1" type="Control" parent="BookFrame/BookPanel/PlantPages/Page3" unique_id=1999000311]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 187.0
+offset_top = 73.99994
+offset_right = 367.0
+offset_bottom = 253.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page3/PlantSlot1" unique_id=1999000312]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page3/PlantSlot1" unique_id=1999000313]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot2" type="Control" parent="BookFrame/BookPanel/PlantPages/Page3" unique_id=1999000321]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 352.0
+offset_top = 73.99994
+offset_right = 532.0
+offset_bottom = 253.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page3/PlantSlot2" unique_id=1999000322]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page3/PlantSlot2" unique_id=1999000323]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot3" type="Control" parent="BookFrame/BookPanel/PlantPages/Page3" unique_id=1999000331]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 260.0
+offset_top = 290.99994
+offset_right = 440.0
+offset_bottom = 470.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page3/PlantSlot3" unique_id=1999000332]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page3/PlantSlot3" unique_id=1999000333]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot4" type="Control" parent="BookFrame/BookPanel/PlantPages/Page3" unique_id=1999000341]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 615.0
+offset_top = 75.99994
+offset_right = 795.0
+offset_bottom = 255.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page3/PlantSlot4" unique_id=1999000342]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page3/PlantSlot4" unique_id=1999000343]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="PlantSlot5" type="Control" parent="BookFrame/BookPanel/PlantPages/Page3" unique_id=1999000351]
+layout_mode = 1
+anchors_preset = 0
+offset_left = 789.0
+offset_top = 74.99994
+offset_right = 969.0
+offset_bottom = 254.99994
+mouse_filter = 2
+
+[node name="PlantTexture" type="TextureRect" parent="BookFrame/BookPanel/PlantPages/Page3/PlantSlot5" unique_id=1999000352]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -70.0
+offset_top = -70.0
+offset_right = 70.0
+offset_bottom = 70.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+expand_mode = 1
+stretch_mode = 5
+
+[node name="PlantName" type="Label" parent="BookFrame/BookPanel/PlantPages/Page3/PlantSlot5" unique_id=1999000353]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -85.0
+offset_top = -26.0
+offset_right = 85.0
+offset_bottom = 2.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.2, 0.15, 0.1, 1)
+theme_override_font_sizes/font_size = 18
+text = "Plant"
+horizontal_alignment = 1
+autowrap_mode = 2
+
+[node name="NavOverlay" type="Control" parent="." unique_id=1999000400]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="PageLabel" type="Label" parent="NavOverlay" unique_id=1861418213]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -60.0
+offset_top = -58.0
+offset_right = 60.0
+offset_bottom = -30.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.95, 0.92, 0.84, 1)
+theme_override_font_sizes/font_size = 24
+text = "01 / 03"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LeftHint" type="Label" parent="NavOverlay" unique_id=1861418214]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 104.0
+offset_top = -58.0
+offset_right = 344.0
+offset_bottom = -30.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.9, 0.87, 0.78, 1)
+theme_override_font_sizes/font_size = 18
+text = "A / ← : Prev"
+vertical_alignment = 1
+
+[node name="RightHint" type="Label" parent="NavOverlay" unique_id=1861418215]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -320.0
+offset_top = -58.0
+offset_right = -40.0
+offset_bottom = -30.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.9, 0.87, 0.78, 1)
+theme_override_font_sizes/font_size = 18
+text = "D / → / Space : Next"
+horizontal_alignment = 2
+vertical_alignment = 1
+
+[node name="FinalMessage" type="Label" parent="." unique_id=1861418216]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -420.0
+offset_top = -40.0
+offset_right = 420.0
+offset_bottom = 40.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.95, 0.93, 0.86, 1)
+theme_override_font_sizes/font_size = 40
+text = "At last, your curiosity is satisfied."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HomeContainer" type="CenterContainer" parent="." unique_id=1861418217]
+unique_name_in_owner = true
+visible = false
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -90.0
+offset_top = -150.0
+offset_right = 90.0
+offset_bottom = -90.0
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="HomeButton" type="Button" parent="HomeContainer" unique_id=1861418218]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(180, 56)
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Home"

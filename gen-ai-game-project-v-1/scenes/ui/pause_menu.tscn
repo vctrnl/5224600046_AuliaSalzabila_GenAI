@@ -1,0 +1,95 @@
+[gd_scene format=3 uid="uid://oxiqxcmhchy3"]
+
+[ext_resource type="Script" uid="uid://dih1gg66npt7h" path="res://ui/pause_menu.gd" id="1_script"]
+[ext_resource type="Texture2D" uid="uid://ba70qitc1wub" path="res://assets/ui_ingame/pause_background.png" id="2_bg_tex"]
+[ext_resource type="Texture2D" uid="uid://dfin2uypecr3s" path="res://assets/ui_ingame/home_button.png" id="3_home_tex"]
+[ext_resource type="Texture2D" uid="uid://2rd0x2h80ijf" path="res://assets/ui_ingame/music_button.png" id="4_music_tex"]
+[ext_resource type="Texture2D" uid="uid://cq8hinv0oaxv2" path="res://assets/ui_ingame/continue_button.png" id="5_continue_tex"]
+
+[node name="PauseMenu" type="Control" unique_id=1432086729]
+process_mode = 3
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_script")
+
+[node name="Background" type="TextureRect" parent="." unique_id=2120350653]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 140.0
+offset_top = 67.0
+offset_right = 140.0
+offset_bottom = 67.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7600001, 0.7600001)
+texture = ExtResource("2_bg_tex")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=791402581]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 140.0
+offset_top = 94.0
+offset_right = 140.0
+offset_bottom = 94.0
+grow_horizontal = 2
+grow_vertical = 2
+scale = Vector2(0.7600001, 0.7600001)
+
+[node name="VBox" type="VBoxContainer" parent="CenterContainer" unique_id=911332928]
+layout_mode = 2
+theme_override_constants/separation = 14
+alignment = 1
+
+[node name="ContinueButton" type="TextureButton" parent="CenterContainer/VBox" unique_id=1266524818]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(315, 87)
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("5_continue_tex")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="MusicRow" type="HBoxContainer" parent="CenterContainer/VBox" unique_id=523809886]
+layout_mode = 2
+theme_override_constants/separation = 4
+
+[node name="LeftSpacer" type="Control" parent="CenterContainer/VBox/MusicRow" unique_id=818210281]
+custom_minimum_size = Vector2(56, 0)
+layout_mode = 2
+
+[node name="MusicButton" type="TextureButton" parent="CenterContainer/VBox/MusicRow" unique_id=1597925411]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(315, 87)
+layout_mode = 2
+texture_normal = ExtResource("4_music_tex")
+ignore_texture_size = true
+stretch_mode = 5
+
+[node name="MusicVolumeLabel" type="Label" parent="CenterContainer/VBox/MusicRow" unique_id=1903329172]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(52, 0)
+layout_mode = 2
+theme_override_colors/font_color = Color(0, 0, 0, 1)
+theme_override_font_sizes/font_size = 22
+text = "65%"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="HomeButton" type="TextureButton" parent="CenterContainer/VBox" unique_id=1109169689]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(315, 87)
+layout_mode = 2
+size_flags_horizontal = 4
+texture_normal = ExtResource("3_home_tex")
+ignore_texture_size = true
+stretch_mode = 5
